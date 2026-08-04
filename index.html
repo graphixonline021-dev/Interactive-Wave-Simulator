@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Wave Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Wave Physics Lab</h1>
+        <p>Adjust parameters to observe real-time motion and automated mathematical calculations.</p>
+    </header>
+
+    <div class="container">
+        <div class="canvas-container">
+            <canvas id="waveCanvas"></canvas>
+        </div>
+
+        <div class="dashboard">
+            <div class="panel">
+                <h2>Adjust Parameters</h2>
+                
+                <div class="control-group">
+                    <label>Amplitude (A): <span id="ampVal">40px</span></label>
+                    <input type="range" id="amplitude" min="10" max="100" value="40">
+                </div>
+
+                <div class="control-group">
+                    <label>Wavelength (&lambda;): <span id="waveVal">200px</span></label>
+                    <input type="range" id="wavelength" min="50" max="400" value="200">
+                </div>
+
+                <div class="control-group">
+                    <label>Frequency (f): <span id="freqVal">1.50 Hz</span></label>
+                    <input type="range" id="frequency" min="0.5" max="5.0" step="0.1" value="1.5">
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Calculated Data</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <p>Frequency (f)</p>
+                        <div id="calcFreq">1.50 Hz</div>
+                    </div>
+                    <div class="stat-card">
+                        <p>Period (T = 1/f)</p>
+                        <div id="calcPeriod">0.67 s</div>
+                    </div>
+                    <div class="stat-card">
+                        <p>Wavelength (&lambda;)</p>
+                        <div id="calcWave">200 m</div>
+                    </div>
+                    <div class="stat-card">
+                        <p>Velocity (v = f &times; &lambda;)</p>
+                        <div id="calcVelocity">300 m/s</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</html>
